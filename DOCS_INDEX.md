@@ -14,10 +14,9 @@
 ## 工作区级文档
 
 - [资产盘点与上传清单](ASSET_INVENTORY_2026-11-30.md)
-- [网盘链接回填表](ASSET_LINKS.md) —— 上传完成后回填
+- [网盘资产链接](ASSET_LINKS.md) —— 百度网盘 `tcm_netdisk`，提取码 `sd2q`
 - [压缩包元数据](_netdisk_packages/packages.json)
 
-`tcm_data` 和 `tcm_proto` 不在本次上传/整理范围内。
 
 ## 归档约定
 
