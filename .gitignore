@@ -1,0 +1,9 @@
+tcm_backend/
+tcm_data/
+tcm_experiments/
+tcm_frontend/
+tcm_proto/
+tongue-train/
+.superpowers/
+.workbuddy/
+_netdisk_packages/*.zip

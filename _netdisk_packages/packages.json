@@ -1,0 +1,27 @@
+{
+  "tcm_inference_backend_assets_2026-11-30.zip": {
+    "files": 9,
+    "source_bytes": 147621771,
+    "zip_bytes": 102704294,
+    "seconds": 3.7
+  },
+  "tcm_tongue_backend_assets_2026-11-30.zip": {
+    "files": 4,
+    "source_bytes": 189012634,
+    "zip_bytes": 176100318,
+    "seconds": 6.5
+  },
+  "tcm_experiments_assets_2026-11-30.zip": {
+    "files": 8822,
+    "source_bytes": 4302434286,
+    "zip_bytes": 4193829090,
+    "seconds": 144.7,
+    "note": "原始数据 data/ + 舌象图像 origin/Tongue2 + 当前发布包；不含 .cache/ 与 emb/"
+  },
+  "tongue_train_assets_2026-11-30.zip": {
+    "files": 26170,
+    "source_bytes": 7723676560,
+    "zip_bytes": 7442306824,
+    "seconds": 256.5
+  }
+}
