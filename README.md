@@ -11,11 +11,11 @@
 
 | 项目 | 仓库 |
 |---|---|
-| 推理后端 | `tcm_inference_backend` |
-| 医生端前端 | `tcm_frontend` |
-| 本地客户端 | `tcm_client` |
-| 舌象推理后端 | `tcm_tongue_backend` |
-| 实验原型 | `tcm_experiments` |
-| 舌象训练 | `tcm_tongue_train` |
+| 推理后端 | [tcm_inference_backend](https://github.com/a-littlebit/tcm_inference_backend) |
+| 医生端前端 | [tcm_frontend](https://github.com/a-littlebit/tcm_frontend) |
+| 本地客户端 | [tcm_client](https://github.com/a-littlebit/tcm_client) |
+| 舌象推理后端 | [tcm_tongue_backend](https://github.com/a-littlebit/tcm_tongue_backend) |
+| 实验原型 | [tcm_experiments](https://github.com/a-littlebit/tcm_experiments) |
+| 舌象训练 | [tcm_tongue_train](https://github.com/a-littlebit/tcm_tongue_train) |
 
 `docs/` 与实现代码在各项目仓库内；网盘大资产解压到工作区根目录后即可按现有相对路径使用。
